@@ -9,7 +9,7 @@ use Inertia\Inertia;
 Route::get('/', function () {
     return Inertia::render('Home');
 })->name('home');
-Route::inertia('/register','Auth/Register')->name('register');
+Route::inertia('/register', 'auth/Register')->name('register');
 
 
 
